@@ -1,0 +1,530 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HackConnect - Smart Hackathon Portal</title>
+
+<link rel="stylesheet" href="main.css">
+
+</head>
+
+<body>
+
+<img src="technology.jpg" class="bg" alt="Technology Background">
+
+<header>
+
+<nav>
+
+<h2>HackConnect 2026</h2>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#technology">Technologies</a></li>
+
+<li><a href="#schedule">Schedule</a></li>
+
+<li><a href="#register">Register</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<main>
+
+<section id="home">
+
+<div class="box">
+
+<h1>HackConnect 2026</h1>
+
+<h3>Innovate • Collaborate • Transform</h3>
+
+<p>
+
+Welcome to HackConnect 2026, a national-level hackathon that brings together students, developers, designers, and innovators to solve real-world challenges using technology and creativity. Build impactful solutions, network with industry experts, and compete for exciting prizes.
+
+</p>
+
+<button onclick="openModal('rulesModal')">
+
+View Rules
+
+</button>
+
+<a href="#register">
+
+<button>
+
+Register Now
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="box">
+
+<h1>About HackConnect</h1>
+
+<p>
+
+HackConnect is an innovation-driven event that encourages participants to collaborate, develop practical solutions, and showcase their technical expertise. Teams work together to solve industry and social challenges while learning emerging technologies.
+
+</p>
+
+<h3>Objectives</h3>
+
+<ul>
+
+<li>Promote Innovation</li>
+
+<li>Encourage Team Collaboration</li>
+
+<li>Develop Real-world Solutions</li>
+
+<li>Enhance Technical Skills</li>
+
+<li>Connect with Industry Experts</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="technology">
+
+<div class="box">
+
+<h1>Technologies Covered</h1>
+
+<div class="grid">
+
+<div class="card" onclick="openModal('aiModal')">
+
+Artificial Intelligence
+
+</div>
+
+<div class="card" onclick="openModal('mlModal')">
+
+Machine Learning
+
+</div>
+
+<div class="card" onclick="openModal('cloudModal')">
+
+Cloud Computing
+
+</div>
+
+<div class="card" onclick="openModal('cyberModal')">
+
+Cyber Security
+
+</div>
+
+<div class="card" onclick="openModal('iotModal')">
+
+Internet of Things
+
+</div>
+
+<div class="card" onclick="openModal('webModal')">
+
+Web Development
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="schedule">
+
+<div class="box">
+
+<h1>Event Schedule</h1>
+
+<ul>
+
+<li>09:00 AM - Registration</li>
+
+<li>10:00 AM - Opening Ceremony</li>
+
+<li>11:00 AM - Problem Statement Release</li>
+
+<li>12:00 PM - Coding Begins</li>
+
+<li>05:00 PM - Project Presentation</li>
+
+<li>06:00 PM - Prize Distribution</li>
+
+</ul>
+
+</div>
+
+</section>
+```
+```html
+<section id="prizes">
+
+<div class="box">
+
+<h1>Prize Pool</h1>
+
+<p>The top-performing teams will be rewarded with exciting cash prizes and certificates.</p>
+
+<ul>
+
+<li>🥇 First Prize - ₹1,00,000</li>
+
+<li>🥈 Second Prize - ₹50,000</li>
+
+<li>🥉 Third Prize - ₹25,000</li>
+
+<li>🏅 Participation Certificates for all finalists</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="register">
+
+<div class="box">
+
+<h1>Hackathon Registration Form</h1>
+
+<p>
+
+Complete the registration form below to participate in HackConnect 2026.
+
+</p>
+
+<form>
+
+<input type="text" id="name" placeholder="Full Name" required>
+
+<input type="email" id="email" placeholder="Email Address" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
+
+<input type="text" placeholder="College Name" required>
+
+<input type="text" placeholder="Branch">
+
+<input type="number" placeholder="Year of Study">
+
+<input type="text" placeholder="Team Name">
+
+<input type="number" placeholder="Team Size">
+
+<button type="button" onclick="saveName()">
+
+Register
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<section id="location">
+
+<div class="box">
+
+<h1>Find Your Location</h1>
+
+<p>
+
+Click below to detect your current location using the HTML5 Geolocation API.
+
+</p>
+
+<button onclick="getLocation()">
+
+Get My Location
+
+</button>
+
+<p id="demo"></p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="box">
+
+<h1>Contact Us</h1>
+
+<p>
+
+For registration support or sponsorship queries, feel free to contact us.
+
+</p>
+
+<p>Email : hackconnect2026@gmail.com</p>
+
+<p>Phone : +91 9876543210</p>
+
+<p>Website : www.hackconnect2026.com</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 HackConnect. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</main>
+
+<div id="rulesModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Hackathon Rules</h2>
+
+<p>Maximum 4 members per team.</p>
+
+<p>No plagiarism or copied projects.</p>
+
+<p>Bring your own laptop and charger.</p>
+
+<p>Judges' decision will be final.</p>
+
+<button onclick="closeModal('rulesModal')">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+<div id="aiModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Artificial Intelligence</h2>
+
+<p>
+
+Artificial Intelligence enables machines to simulate human intelligence and solve complex problems.
+
+</p>
+
+<button onclick="closeModal('aiModal')">Close</button>
+
+</div>
+
+</div>
+
+<div id="mlModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Machine Learning</h2>
+
+<p>
+
+Machine Learning enables systems to learn patterns from data and improve automatically.
+
+</p>
+
+<button onclick="closeModal('mlModal')">Close</button>
+
+</div>
+
+</div>
+
+<div id="cloudModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Cloud Computing</h2>
+
+<p>
+
+Cloud Computing provides scalable computing resources over the internet.
+
+</p>
+
+<button onclick="closeModal('cloudModal')">Close</button>
+
+</div>
+
+</div>
+
+<div id="cyberModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Cyber Security</h2>
+
+<p>
+
+Cyber Security protects digital systems and information from threats and attacks.
+
+</p>
+
+<button onclick="closeModal('cyberModal')">Close</button>
+
+</div>
+
+</div>
+
+<div id="iotModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Internet of Things</h2>
+
+<p>
+
+IoT connects smart devices and enables communication through the internet.
+
+</p>
+
+<button onclick="closeModal('iotModal')">Close</button>
+
+</div>
+
+</div>
+
+<div id="webModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Web Development</h2>
+
+<p>
+
+Web Development focuses on creating responsive websites and modern web applications.
+
+</p>
+
+<button onclick="closeModal('webModal')">Close</button>
+
+</div>
+
+</div>
+
+```html
+<script>
+
+function saveName(){
+
+var name=document.getElementById("name").value;
+
+if(name==""){
+
+alert("Please enter your name.");
+
+return;
+
+}
+
+localStorage.setItem("Participant",name);
+
+alert("Registration Saved Successfully!");
+
+}
+
+function getLocation(){
+
+if(navigator.geolocation){
+
+navigator.geolocation.getCurrentPosition(showPosition);
+
+}
+
+else{
+
+document.getElementById("demo").innerHTML="Geolocation is not supported.";
+
+}
+
+}
+
+function showPosition(position){
+
+document.getElementById("demo").innerHTML=
+
+"Latitude : "+position.coords.latitude+
+
+"<br>Longitude : "+position.coords.longitude;
+
+}
+
+function openModal(id){
+
+document.getElementById(id).style.display="block";
+
+}
+
+function closeModal(id){
+
+document.getElementById(id).style.display="none";
+
+}
+
+window.onclick=function(event){
+
+var modals=document.getElementsByClassName("modal");
+
+for(var i=0;i<modals.length;i++){
+
+if(event.target==modals[i]){
+
+modals[i].style.display="none";
+
+}
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
+```
+
+```
